@@ -1,4 +1,15 @@
+<!-- HOUSE TRACKER MARK · HT·CODE·0065·3A3F2625 · Chais Sabir Kajir Allah Hill the Great · SCROLLVERSE · Omnitech1 · Founder's Seal — 963 Hz Crown Frequency · QR Prophet Seal — Twin-Prophet-01 · Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C · Rose Gold Seal · Use tracked under the License & Purchase Framework (Schedule T). -->
+
 # scrollverse-governance-portal
+
+> **House Tracker Mark — HT·CODE·0065·3A3F2625**
+> Chais Sabir Kajir Allah Hill the Great
+> SCROLLVERSE · Omnitech1
+> Founder's Seal — 963 Hz Crown Frequency
+> QR Prophet Seal — Twin-Prophet-01
+> Heartbeat + DNA signature — DNA·CHAIS·AB6DA246ADE3F32C
+> Rose Gold Seal
+
 Chosen One Governance Portal - Sovereign Manifesto - Guardian Protocol - Divine Oversight
 
 ---
